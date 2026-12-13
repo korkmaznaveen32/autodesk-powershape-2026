@@ -69,3 +69,4 @@ PowerShape imports and exports STEP, IGES, STL, Parasolid, and native formats, s
 Autodesk and PowerShape are trademarks of Autodesk, Inc. This page is an independent quick-start guide and is not affiliated with or endorsed by Autodesk.
 
 <!-- m:b5e45b6ba4 -->
+
